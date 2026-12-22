@@ -1,0 +1,17 @@
+# direct dependencies as installed for the reported numbers (base environment: provenance/pip_freeze.txt; the second block was added for AnomalyDINO)
+torch==2.5.1
+torchvision==0.20.1
+numpy==2.4.4
+pandas==3.0.3
+scipy==1.17.1
+scikit-learn==1.9.0
+matplotlib==3.11.0
+pillow==12.2.0
+tqdm==4.68.4
+PyYAML==6.0.3
+tifffile==2026.3.3
+threadpoolctl==3.6.0
+
+opencv-python==4.11.0.86  # the authors' pin; replaces the version in pip_freeze.txt
+faiss-gpu-cu12==1.14.1.post1
+pytest  # only for the authors' unit tests

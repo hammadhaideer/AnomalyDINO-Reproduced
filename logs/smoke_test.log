@@ -1,0 +1,20 @@
+Loading model: dinov2_vits14
+Device: cuda
+Smaller edge size: 448
+Warning: no 'good' test folder for object (expected to be at /tmp/anomalydino_6mdo_8bz/data/object/test/good/)! Just running inference, no evaluation will be performed.
+wrote 10 scores and maps to /tmp/tmpqxu0__w_/o1
+Loading model: dinov2_vits14
+Device: cuda
+Smaller edge size: 448
+Warning: no 'good' test folder for object (expected to be at /tmp/anomalydino_x8e56mzp/data/object/test/good/)! Just running inference, no evaluation will be performed.
+wrote 10 scores and maps to /tmp/tmpqxu0__w_/o2
+$ python eval_protocol.py --ref_dir /tmp/tmpqxu0__w_/ref --query_dir /tmp/tmpqxu0__w_/query --out_dir /tmp/tmpqxu0__w_/o1 --category screw --shots 2 --seed 0 --device cuda:3 --img_size 448
+PASS scores.csv has 10 rows (expected 10)
+PASS all scores finite
+PASS one map per query
+PASS map float16 and finite, shape (1024, 1024)
+PASS run_info.json complete
+PASS mean anomalous score 0.1885 > mean normal score 0.1539
+$ python eval_protocol.py --ref_dir /tmp/tmpqxu0__w_/ref --query_dir /tmp/tmpqxu0__w_/query --out_dir /tmp/tmpqxu0__w_/o2 --category screw --shots 2 --seed 0 --device cuda:3 --img_size 448
+PASS determinism: identical scores for the same seed run twice
+SMOKE TEST PASSED

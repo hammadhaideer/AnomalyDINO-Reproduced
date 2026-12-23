@@ -24,3 +24,4 @@ python reproduction/run_anomalydino.py --rng_seed 0 -- --dataset MVTec --shots 2
 python reproduction/run_anomalydino.py --rng_seed 0 -- --dataset MVTec --shots 4 --just_seed 1 --resolution 448 --preprocess agnostic --eval_segm --no-save_examples --device cuda:3 --data_root <MVTec>
 python reproduction/run_anomalydino.py --rng_seed 0 -- --dataset VisA --shots 4 --just_seed 1 --resolution 448 --preprocess agnostic --eval_segm --no-save_examples --device cuda:3 --data_root <VisA>
 python reproduction/run_anomalydino.py --rng_seed 0 -- --dataset VisA --shots 2 --just_seed 1 --resolution 672 --preprocess agnostic --eval_segm --no-save_examples --device cuda:3 --data_root <VisA>
+python reproduction/run_anomalydino.py --rng_seed 0 -- --dataset MVTec --shots 2 --just_seed 2 --resolution 672 --preprocess agnostic --eval_segm --no-save_examples --device cuda:3 --data_root <MVTec>

@@ -1,0 +1,104 @@
+{
+    "candle": {
+        "seg_AUPRO": 0.971658962506473,
+        "seg_AUROC": 0.9896392390807859,
+        "seg_F1": 0.35740542939976977,
+        "classification_AUROC": 0.8679999999999999,
+        "classification_AP": 0.868469732670744,
+        "classification_F1": 0.8132780082987552
+    },
+    "capsules": {
+        "seg_AUPRO": 0.9511698022669783,
+        "seg_AUROC": 0.950335937661457,
+        "seg_F1": 0.46701135587499765,
+        "classification_AUROC": 0.9896666666666667,
+        "classification_AP": 0.9945929872962727,
+        "classification_F1": 0.9753694581280788
+    },
+    "cashew": {
+        "seg_AUPRO": 0.9665439188894811,
+        "seg_AUROC": 0.9945602766832704,
+        "seg_F1": 0.672541070672985,
+        "classification_AUROC": 0.9396,
+        "classification_AP": 0.971317374427665,
+        "classification_F1": 0.8995215311004784
+    },
+    "chewinggum": {
+        "seg_AUPRO": 0.928560727779113,
+        "seg_AUROC": 0.9949821801506317,
+        "seg_F1": 0.6853374036482479,
+        "classification_AUROC": 0.988,
+        "classification_AP": 0.9946199460666796,
+        "classification_F1": 0.9696969696969697
+    },
+    "fryum": {
+        "seg_AUPRO": 0.9414620613740005,
+        "seg_AUROC": 0.9726790613342869,
+        "seg_F1": 0.49258293016849786,
+        "classification_AUROC": 0.9683999999999999,
+        "classification_AP": 0.9860143839316173,
+        "classification_F1": 0.9320388349514563
+    },
+    "macaroni1": {
+        "seg_AUPRO": 0.980942940695414,
+        "seg_AUROC": 0.9950627291131076,
+        "seg_F1": 0.35650331726284407,
+        "classification_AUROC": 0.8882,
+        "classification_AP": 0.8867396775042924,
+        "classification_F1": 0.8380952380952381
+    },
+    "macaroni2": {
+        "seg_AUPRO": 0.9451851330286247,
+        "seg_AUROC": 0.9919930982144113,
+        "seg_F1": 0.25773992679334434,
+        "classification_AUROC": 0.67,
+        "classification_AP": 0.6337783990963326,
+        "classification_F1": 0.7071428571428571
+    },
+    "pcb1": {
+        "seg_AUPRO": 0.9355906430316284,
+        "seg_AUROC": 0.9916899894255078,
+        "seg_F1": 0.7985136738549442,
+        "classification_AUROC": 0.9539000000000001,
+        "classification_AP": 0.9581966354849185,
+        "classification_F1": 0.8866995073891626
+    },
+    "pcb2": {
+        "seg_AUPRO": 0.9177682473199119,
+        "seg_AUROC": 0.959943329078299,
+        "seg_F1": 0.40435581098891604,
+        "classification_AUROC": 0.8865999999999999,
+        "classification_AP": 0.905927028226029,
+        "classification_F1": 0.7958115183246074
+    },
+    "pcb3": {
+        "seg_AUPRO": 0.9216699983903764,
+        "seg_AUROC": 0.9725800643703827,
+        "seg_F1": 0.5151942935082044,
+        "classification_AUROC": 0.9476237623762377,
+        "classification_AP": 0.9490855191006287,
+        "classification_F1": 0.8866995073891626
+    },
+    "pcb4": {
+        "seg_AUPRO": 0.832501429119755,
+        "seg_AUROC": 0.9620556928860164,
+        "seg_F1": 0.334356111638554,
+        "classification_AUROC": 0.9271287128712872,
+        "classification_AP": 0.9173468125964006,
+        "classification_F1": 0.888888888888889
+    },
+    "pipe_fryum": {
+        "seg_AUPRO": 0.9780740588415304,
+        "seg_AUROC": 0.9915751213532201,
+        "seg_F1": 0.5694039808767498,
+        "classification_AUROC": 0.921,
+        "classification_AP": 0.9570000694807888,
+        "classification_F1": 0.9178743961352657
+    },
+    "mean_au_pro": 0.939260660270274,
+    "mean_segmentation_au_roc": 0.9805913932792815,
+    "mean_segmentation_f1": 0.49257877539067124,
+    "mean_classification_au_roc": 0.9123432618261825,
+    "mean_classification_ap": 0.9185907138235309,
+    "mean_classification_f1": 0.8759263929617435
+}

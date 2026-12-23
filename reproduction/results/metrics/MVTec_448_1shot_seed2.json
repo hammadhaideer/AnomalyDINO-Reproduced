@@ -1,0 +1,128 @@
+{
+    "bottle": {
+        "seg_AUPRO": 0.9618339360941754,
+        "seg_AUROC": 0.987853542265235,
+        "seg_F1": 0.7858396179906055,
+        "classification_AUROC": 0.9896825396825396,
+        "classification_AP": 0.9965585940645305,
+        "classification_F1": 0.9841269841269841
+    },
+    "cable": {
+        "seg_AUPRO": 0.8875490931906821,
+        "seg_AUROC": 0.9417935774280455,
+        "seg_F1": 0.621791586481211,
+        "classification_AUROC": 0.9025487256371815,
+        "classification_AP": 0.9476099583243682,
+        "classification_F1": 0.865979381443299
+    },
+    "capsule": {
+        "seg_AUPRO": 0.9666743609601213,
+        "seg_AUROC": 0.9828678620400151,
+        "seg_F1": 0.48482381707251987,
+        "classification_AUROC": 0.9409652971679298,
+        "classification_AP": 0.9869960201432557,
+        "classification_F1": 0.9469026548672567
+    },
+    "carpet": {
+        "seg_AUPRO": 0.9778766180077663,
+        "seg_AUROC": 0.9909878824526526,
+        "seg_F1": 0.646501513483822,
+        "classification_AUROC": 1.0,
+        "classification_AP": 1.0,
+        "classification_F1": 1.0
+    },
+    "grid": {
+        "seg_AUPRO": 0.960599473514131,
+        "seg_AUROC": 0.9917861186734827,
+        "seg_F1": 0.47221697695120873,
+        "classification_AUROC": 0.9916457811194653,
+        "classification_AP": 0.9973815134852058,
+        "classification_F1": 0.9911504424778761
+    },
+    "hazelnut": {
+        "seg_AUPRO": 0.9731702843947015,
+        "seg_AUROC": 0.9929197281750032,
+        "seg_F1": 0.7252000575449815,
+        "classification_AUROC": 0.9664285714285714,
+        "classification_AP": 0.979814060657417,
+        "classification_F1": 0.9379310344827586
+    },
+    "leather": {
+        "seg_AUPRO": 0.976115908662001,
+        "seg_AUROC": 0.9886166590522717,
+        "seg_F1": 0.34695952211026754,
+        "classification_AUROC": 1.0,
+        "classification_AP": 1.0000000000000002,
+        "classification_F1": 1.0
+    },
+    "metal_nut": {
+        "seg_AUPRO": 0.9359848269469762,
+        "seg_AUROC": 0.9541447371582229,
+        "seg_F1": 0.7017146293643569,
+        "classification_AUROC": 1.0,
+        "classification_AP": 1.0,
+        "classification_F1": 1.0
+    },
+    "pill": {
+        "seg_AUPRO": 0.9642203179219024,
+        "seg_AUROC": 0.967490926716976,
+        "seg_F1": 0.6172256285311558,
+        "classification_AUROC": 0.9118930714675395,
+        "classification_AP": 0.981448245970367,
+        "classification_F1": 0.9484536082474226
+    },
+    "screw": {
+        "seg_AUPRO": 0.906237516954774,
+        "seg_AUROC": 0.9790342702708881,
+        "seg_F1": 0.37076939676687776,
+        "classification_AUROC": 0.9032588645214182,
+        "classification_AP": 0.9646008455883947,
+        "classification_F1": 0.9133858267716535
+    },
+    "tile": {
+        "seg_AUPRO": 0.8852641926532722,
+        "seg_AUROC": 0.9581998001462254,
+        "seg_F1": 0.6523445518250178,
+        "classification_AUROC": 1.0,
+        "classification_AP": 0.9999999999999998,
+        "classification_F1": 1.0
+    },
+    "toothbrush": {
+        "seg_AUPRO": 0.9435396037865814,
+        "seg_AUROC": 0.9904793085907062,
+        "seg_F1": 0.6358234834921979,
+        "classification_AUROC": 1.0,
+        "classification_AP": 0.9999999999999999,
+        "classification_F1": 1.0
+    },
+    "transistor": {
+        "seg_AUPRO": 0.6387341576967506,
+        "seg_AUROC": 0.8251346940931111,
+        "seg_F1": 0.37161062433037495,
+        "classification_AUROC": 0.8937499999999999,
+        "classification_AP": 0.8593172048706963,
+        "classification_F1": 0.8095238095238095
+    },
+    "wood": {
+        "seg_AUPRO": 0.9356517407947911,
+        "seg_AUROC": 0.9437683905288501,
+        "seg_F1": 0.6562581682673023,
+        "classification_AUROC": 0.9824561403508771,
+        "classification_AP": 0.9947766131707,
+        "classification_F1": 0.9672131147540983
+    },
+    "zipper": {
+        "seg_AUPRO": 0.8376013847633659,
+        "seg_AUROC": 0.9240069174578719,
+        "seg_F1": 0.45416919683331397,
+        "classification_AUROC": 0.9902836134453782,
+        "classification_AP": 0.9976016322121559,
+        "classification_F1": 0.9874476987447698
+    },
+    "mean_au_pro": 0.9167368944227994,
+    "mean_segmentation_au_roc": 0.9612722943366372,
+    "mean_segmentation_f1": 0.5695499180696809,
+    "mean_classification_au_roc": 0.9648608403213934,
+    "mean_classification_ap": 0.9804069792324728,
+    "mean_classification_f1": 0.9568076370293286
+}

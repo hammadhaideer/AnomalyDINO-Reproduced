@@ -5,7 +5,7 @@ Independent reproduction. Paper: Damm, Laszkiewicz, Lederer, Fischer, *AnomalyDI
 ## What was run
 The authors' unmodified `run_anomalydino.py` with frozen DINOv2 ViT-S/14 and the 'agnostic' preprocessing of the paper. The method has no training. Seed 0, 1, 2 means the first, second and third block of K training images, as in the authors' code. Planned are 1, 2 and 4 shots at 448 and 672 pixels on MVTec AD and VisA (12 settings, 36 runs).
 
-**Finished so far: 6 of 12 settings** (all three seeds each): 1-shot and 2-shot at 448, and 4-shot at 672, on both datasets. Still open: 4-shot at 448, and 1-shot and 2-shot at 672. Single seeds of open settings are in `results/metrics/` but enter no table. Commands of all started runs are in `results/commands.txt`.
+**Finished so far: 6 of 12 settings** (all three seeds each): 1-shot and 2-shot at 448, and 4-shot at 672, on both datasets. Still open: 4-shot at 448, and 1-shot and 2-shot at 672. Single seeds of open settings are in `results/metrics/` but enter no table. `results/commands.txt` lists all started runs, including runs that were stopped before the end because the shared GPU was needed; those have no metrics file.
 
 ## Results (paper Table 2 for MVTec AD, Table 3 for VisA; mean and standard deviation over three seeds, in %)
 The table is in the README and in [tables/summary.csv](tables/summary.csv).
